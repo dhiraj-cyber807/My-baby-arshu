@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Arshi ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Pacifico&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* BODY */
+
+body{
+    overflow:hidden;
+    font-family:'Poppins',sans-serif;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#111;
+    position:relative;
+}
+
+/* FLOWER DECORATION */
+
+body::before{
+    content:"🌷 🌹 🌷 🌹 🌷 🌹 🌷 🌹 🌷 🌹";
+    position:absolute;
+    top:20px;
+    left:0;
+    width:100%;
+    font-size:40px;
+    text-align:center;
+    animation:moveFlowers 12s linear infinite;
+    opacity:0.8;
+}
+
+body::after{
+    content:"🌹 🌷 🌹 🌷 🌹 🌷 🌹 🌷 🌹 🌷";
+    position:absolute;
+    bottom:20px;
+    left:0;
+    width:100%;
+    font-size:40px;
+    text-align:center;
+    animation:moveFlowersReverse 12s linear infinite;
+    opacity:0.8;
+}
+
+@keyframes moveFlowers{
+
+    0%{
+        transform:translateX(-100px);
+    }
+
+    100%{
+        transform:translateX(100px);
+    }
+}
+
+@keyframes moveFlowersReverse{
+
+    0%{
+        transform:translateX(100px);
+    }
+
+    100%{
+        transform:translateX(-100px);
+    }
+}
+
+/* FLOATING EFFECT */
+
+.container{
+    width:90%;
+    max-width:900px;
+    height:90vh;
+    background:rgba(0,0,0,0.45);
+    backdrop-filter:blur(12px);
+    border-radius:30px;
+    overflow:hidden;
+    position:relative;
+    animation:float 4s ease-in-out infinite;
+    box-shadow:0 0 35px rgba(255,105,180,0.4);
+}
+
+@keyframes float{
+    0%{transform:translateY(0px);}
+    50%{transform:translateY(-10px);}
+    100%{transform:translateY(0px);}
+}
+
+/* PAGES */
+
+.page{
+    width:100%;
+    height:100%;
+    display:none;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+    position:absolute;
+    top:0;
+    left:0;
+    color:white;
+    animation:fade 1s;
+}
+
+.page.active{
+    display:flex;
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:scale(0.95);
+    }
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+
+/* TEXT */
+
+h1{
+    font-family:'Pacifico',cursive;
+    font-size:3rem;
+    text-shadow:0 0 15px white;
+    animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+    from{color:#fff;}
+    to{color:#ffd6ff;}
+}
+
+p{
+    font-size:1.4rem;
+    margin-top:20px;
+    color:white;
+    font-weight:500;
+}
+
+/* FLOWER */
+
+.flower{
+    font-size:110px;
+    animation:spin 5s linear infinite;
+    margin-top:20px;
+}
+
+@keyframes spin{
+    from{transform:rotate(0deg);}
+    to{transform:rotate(360deg);}
+}
+
+/* KISS ANIMATION */
+
+.kiss{
+    font-size:100px;
+    margin-top:20px;
+    animation:kissmove 2s infinite alternate;
+}
+
+@keyframes kissmove{
+    from{
+        transform:translateY(0px) scale(1);
+    }
+    to{
+        transform:translateY(-10px) scale(1.1);
+    }
+}
+
+/* BUTTONS */
+
+.buttons{
+    position:absolute;
+    bottom:20px;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    padding:0 30px;
+}
+
+button{
+    padding:12px 25px;
+    border:none;
+    border-radius:50px;
+    font-size:1rem;
+    cursor:pointer;
+    background:white;
+    color:#ff1493;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.1);
+    background:#ffd6ff;
+}
+
+/* VIDEO */
+
+video{
+    width:90%;
+    max-width:700px;
+    border-radius:20px;
+    margin-top:20px;
+    box-shadow:0 0 20px white;
+}
+
+/* TYPING */
+
+#typing{
+    width:80%;
+    font-size:2rem;
+    line-height:1.8;
+    color:white;
+    text-shadow:0 0 10px white;
+}
+
+/* FINAL PAGE */
+
+#page4{
+    overflow:hidden;
+}
+
+.finalText{
+    position:absolute;
+    bottom:100px;
+    font-size:3rem;
+    font-family:'Pacifico',cursive;
+    color:white;
+    text-shadow:0 0 20px pink;
+    animation:pulse 1.5s infinite;
+}
+
+@keyframes pulse{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.1);}
+    100%{transform:scale(1);}
+}
+
+#fireworks{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- BACKGROUND MUSIC -->
+
+<audio id="bgmusic" autoplay loop>
+    <source src="https://files.catbox.moe/8zon60.mp3" type="audio/mp3">
+</audio>
+
+<div class="container">
+
+    <!-- PAGE 1 -->
+
+    <div class="page active" id="page1">
+
+        <h1>Heya it's your dhiru arshu ❤️</h1>
+
+        <div class="flower">🌸</div>
+
+        <p>Take it my love 💖</p>
+
+    </div>
+
+    <!-- PAGE 2 -->
+
+    <div class="page" id="page2">
+
+        <h1>Hmmm yk bacchu i love youu 💞</h1>
+
+        <div class="kiss">🤵🏻💋👸🏻</div>
+
+        <p>yk what celestia baby? 💕</p>
+
+        <!-- VIDEO CONTAINER -->
+
+        <div id="videoContainer" style="display:none; width:100%; justify-content:center; align-items:center; flex-direction:column;">
+
+            <video id="loveVideo" controls autoplay>
+                <source src="https://files.catbox.moe/lbxvm8.mp4" type="video/mp4">
+            </video>
+
+        </div>
+
+    </div>
+
+    <!-- PAGE 3 -->
+
+    <div class="page" id="page3">
+
+        <h1 id="typing"></h1>
+
+    </div>
+
+    <!-- PAGE 4 -->
+
+    <div class="page" id="page4">
+
+        <h1>I LOVE YOU ARSHI 💖</h1>
+
+        <p>YOU DA BEST BABY ✨</p>
+
+        <canvas id="fireworks"></canvas>
+
+        <div class="finalText">
+            ARSHI ❤️ DHIRAJ
+        </div>
+
+    </div>
+
+    <!-- BUTTONS -->
+
+    <div class="buttons">
+
+        <button onclick="prevPage()">⬅ Back</button>
+
+        <button onclick="nextPage()">Next ➡</button>
+
+    </div>
+
+</div>
+
+<script>
+
+/* VARIABLES */
+
+let currentPage = 1;
+const totalPages = 4;
+
+const bgMusic = document.getElementById("bgmusic");
+const video = document.getElementById("loveVideo");
+
+/* FORCE MUSIC AUTOPLAY */
+
+window.addEventListener("load", () => {
+
+    bgMusic.volume = 1;
+
+    const playPromise = bgMusic.play();
+
+    if(playPromise !== undefined){
+
+        playPromise.catch(() => {
+
+            document.body.addEventListener("click", () => {
+                bgMusic.play();
+            }, { once:true });
+
+        });
+    }
+});
+
+/* SHOW PAGE */
+
+function showPage(page){
+
+    document.querySelectorAll('.page').forEach(p=>{
+        p.classList.remove('active');
+    });
+
+    document.getElementById("page"+page).classList.add('active');
+}
+
+/* NEXT PAGE */
+
+function nextPage(){
+
+    if(currentPage < totalPages){
+
+        currentPage++;
+
+        showPage(currentPage);
+
+        /* PAGE 2 */
+
+        if(currentPage === 2){
+
+            setTimeout(()=>{
+
+                document.getElementById("videoContainer").style.display = "flex";
+
+                video.play();
+
+            },5000);
+
+            /* AUTO FLIP AFTER VIDEO */
+
+            video.onended = () => {
+
+                bgMusic.play();
+
+                currentPage = 3;
+
+                showPage(currentPage);
+
+                startTyping();
+            };
+        }
+
+        /* PAGE 3 */
+
+        if(currentPage === 3){
+
+            startTyping();
+        }
+
+        /* PAGE 4 */
+
+        if(currentPage === 4){
+
+            startFireworks();
+        }
+    }
+}
+
+/* PREVIOUS PAGE */
+
+function prevPage(){
+
+    if(currentPage > 1){
+
+        currentPage--;
+
+        showPage(currentPage);
+
+        video.pause();
+
+        document.getElementById("videoContainer").style.display = "none";
+
+        bgMusic.play();
+    }
+}
+
+/* MUSIC CONTROL */
+
+video.addEventListener("play", ()=>{
+
+    bgMusic.pause();
+});
+
+video.addEventListener("ended", ()=>{
+
+    bgMusic.play();
+});
+
+video.addEventListener("pause", ()=>{
+
+    if(!video.ended){
+        bgMusic.play();
+    }
+});
+
+/* TYPING EFFECT */
+
+const text = "Arshu, you’re my baby and I love you so much. You make my days feel lighter and my heart feel full in the sweetest way possible. No matter what happens, you’ll always be the most special person to me, my Celestia forever ❤️";
+
+let index = 0;
+let typingStarted = false;
+
+function startTyping(){
+
+    if(typingStarted) return;
+
+    typingStarted = true;
+
+    const typingElement = document.getElementById("typing");
+
+    function type(){
+
+        if(index < text.length){
+
+            typingElement.innerHTML += text.charAt(index);
+
+            index++;
+
+            setTimeout(type,50);
+
+        }else{
+
+            /* AUTO MOVE TO PAGE 4 */
+
+            setTimeout(()=>{
+
+                currentPage = 4;
+
+                showPage(currentPage);
+
+                startFireworks();
+
+            },3000);
+        }
+    }
+
+    type();
+}
+
+/* FIREWORKS */
+
+function startFireworks(){
+
+    const canvas = document.getElementById("fireworks");
+
+    const ctx = canvas.getContext("2d");
+
+    canvas.width = window.innerWidth;
+
+    canvas.height = window.innerHeight;
+
+    const fireworks = [];
+
+    function createFirework(){
+
+        const x = Math.random() * canvas.width;
+
+        const y = Math.random() * canvas.height / 2;
+
+        for(let i=0;i<100;i++){
+
+            fireworks.push({
+
+                x:x,
+                y:y,
+                radius:2,
+                speedX:(Math.random()-0.5)*8,
+                speedY:(Math.random()-0.5)*8,
+                alpha:1
+            });
+        }
+    }
+
+    function animate(){
+
+        ctx.clearRect(0,0,canvas.width,canvas.height);
+
+        fireworks.forEach((f,index)=>{
+
+            f.x += f.speedX;
+
+            f.y += f.speedY;
+
+            f.alpha -= 0.01;
+
+            ctx.beginPath();
+
+            ctx.arc(f.x,f.y,f.radius,0,Math.PI*2);
+
+            ctx.fillStyle = `rgba(255,255,255,${f.alpha})`;
+
+            ctx.fill();
+
+            if(f.alpha <= 0){
+
+                fireworks.splice(index,1);
+            }
+        });
+
+        requestAnimationFrame(animate);
+    }
+
+    setInterval(createFirework,700);
+
+    animate();
+}
+
+</script>
+
+</body>
+  </html>
